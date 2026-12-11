@@ -1,0 +1,54 @@
+1. La Navigation (Le Menu Fixe)
+Style : Texte en Or sur fond Noir profond.
+
+Entrées : L'Album | Prestations | Médias | Contact.
+
+2. Section : L'Album & Son Histoire (Le "Cœur")
+C'est ici que l'on découvre l'artiste. Pour l'histoire, je te suggère cette progression :
+
+L'Origine : Le déclic ou l'émotion qui a donné naissance au projet.
+
+La Création : Quelques mots sur ton travail de composition et d'enregistrement (ton côté perfectionniste).
+
+L'Univers : Ce que tu as voulu transmettre à travers ces morceaux.
+
+Visuel : À gauche, la pochette de l'album (avec un liseré doré) ; à droite, le texte.
+
+3. Section : Prestations Piano-Voix (Le "Savoir-faire")
+On peut organiser cette partie sous forme de "cartes" ou de colonnes pour que ce soit très lisible sur mobile :
+
+- Bars, Pubs & Restaurants : L'ambiance conviviale, le répertoire varié, l'interaction avec le public.
+
+- Mariages & Anniversaires : Le "sur-mesure", incontournable pour que réussissent votre évènement, bien sûr,  l'émotion, et l'accompagnement de vos moments clés.
+
+- Événementiel & Entreprises : Le professionnalisme, l'élégance, l'animation de cocktails ou de soirées de gala.
+
+4. Section : Espace Médias (La "Preuve")
+C'est ici que tes futurs clients se décident en t'écoutant.
+
+Vidéos (YouTube) : On intégrera les vidéos directement (embed). Sur mobile, elles s'empileront les unes sous les autres.
+liens YouTube : 
+- 2 titres enregistrés sur scène - https://youtu.be/TQdd9s8xALA?si=uZpJYbq0LvDf6VB2
+- mon passage (réussi) à The Voice, en Roumanie - https://youtu.be/LexUZUmXZSI?si=UKS12cSqHF0cy_-V
+
+Extraits Audio (Hébergés chez Free) : Un lecteur audio simple et élégant pour chaque extrait de l'album.
+
+- J'ai goûté aux poisons
+- L'inspiration
+- Pardon
+
+Astuce technique : On utilisera la balise standard <audio>, elle est très légère et fonctionne parfaitement sur tous les téléphones.
+
+5. Section : Contact (L'Appel à l'action)
+Un rappel de tes coordonnées (Tél : 06 60 41 92 26 Email : christapor@gmail.com) écrit en blanc sur fond noir, avec un bouton "Envoyer un message" doré.
+
+Exemple de structure pour "L'histoire de mon album"
+Pour t'aider à rédiger, voici un canevas que tu peux remplir :
+
+Titre : JE VOUS AIME : Une aventure humaine et musicale.
+
+Introduction : "Après des années à interpréter les grands standards pour vous, j'ai ressenti le besoin de laisser une "trace" de mon passage sur cette planète, un peu de moi pour vous, de moi vers vous. Je me livre et vous le livre tel quel. Les paroles sont le fruit de mon imagination, souvent ayant pris naissance d'évènements que j'ai vécus ou que d'autres ont vécus, dont j'ai été le témoin."
+
+Le récit : L'enregistrement a eu lieu à Paris, avec un magnifique paino de concert dans le studio. Comme je voulais un album "studio/live", mes deux géniaux ingénieurs du son se sont décarcassés pour isoler le piano du micro : couvertures, panneaux en mousse, et j'en passe ! Merci à Christophe et Greg !
+
+Conclusion : "Cet album, c'est un morceau de mon histoire que je partage avec vous."

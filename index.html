@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YW667W7JQT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-YW667W7JQT');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christapor | Pianiste Entertainer</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        /* --- Palette de couleurs & Variables --- */
+        :root {
+            --or-plat: #d4af37;
+            --texture-or: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5B7, #aa771c);
+            --noir-profond: #0a0a0a;
+            --noir-leger: #141414;
+            --blanc-casse: #f5f5f5;
+        }
+
+        /* --- Configuration générale --- */
+        html { scroll-behavior: smooth; }
+        body { 
+            background-color: var(--noir-profond); 
+            color: var(--blanc-casse); 
+            font-family: 'Georgia', serif; 
+            margin: 0; 
+            line-height: 1.7; 
+        }
+
+        /* Titres avec texture OR métallique */
+        h1, h2, h3 { 
+            background-image: var(--texture-or);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+            display: inline-block;
+        }
+
+        h2 { margin-top: 0; margin-bottom: 30px; text-align: center; font-size: 2rem; width: 100%; }
+
+        /* Animation de pulsation Or pour les titres */
+        @keyframes pulseOrText {
+            0% { transform: scale(1); filter: brightness(100%); }
+            50% { transform: scale(1.02); filter: brightness(120%); }
+            100% { transform: scale(1); filter: brightness(100%); }
+        }
+
+        .titre-anime { animation: pulseOrText 3s infinite ease-in-out; }
+
+        /* --- Navigation Fixe --- */
+        header {
+            position: fixed; top: 0; width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            border-bottom: 1px solid var(--or-plat);
+            z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        nav { display: flex; justify-content: center; padding: 15px; }
+        nav a {
+            color: var(--or-plat); text-decoration: none; margin: 0 15px; 
+            font-weight: bold; font-size: 0.9rem; position: relative;
+        }
+        nav a:hover { color: white; }
+        nav a::after {
+            content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0;
+            background: var(--texture-or); transition: width 0.3s;
+        }
+        nav a:hover::after { width: 100%; }
+
+        /* --- Sections & Images --- */
+        section { 
+            padding: 50px 8%; max-width: 1100px; margin: auto; 
+            scroll-margin-top: 80px;
+        }
+        /* Ajustement pour que le haut ne soit pas caché par le menu */
+        #album { padding-top: 130px; }
+
+        .container-flex { display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .flex-item { flex: 1; min-width: 300px; }
+
+        .deco-img {
+            width: 100%; height: 400px; object-fit: cover; opacity: 0.6;
+            border-top: 1px solid #333; border-bottom: 1px solid #333; display: block;
+        }
+        .micro-img {
+            width: 100%; max-width: 400px; height: auto; margin: 30px auto; 
+            display: block; opacity: 0.8; border-radius: 4px; border: 1px solid #333;
+        }
+
+        /* --- Style Album & Release --- */
+        .pochette {
+            border: 3px solid var(--or-plat); box-shadow: 0 0 25px rgba(212, 175, 55, 0.2);
+            max-width: 100%; height: auto; border-radius: 4px;
+        }
+        .badge-release {
+            background: var(--texture-or); color: black; font-weight: bold;
+            padding: 8px 20px; border-radius: 20px; display: inline-block;
+            margin-bottom: 20px; font-size: 1rem;
+        }
+
+        /* --- Streaming Links --- */
+        .streaming-container { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+        .stream-link {
+            padding: 10px 18px; border: 1px solid var(--or-plat); border-radius: 25px;
+            color: white; text-decoration: none; font-size: 0.8rem; font-weight: bold;
+            transition: 0.3s; background: rgba(255,255,255,0.05);
+        }
+        .stream-link:hover { background: var(--texture-or); color: black; border-color: transparent; }
+
+        /* --- Médias & Vidéos --- */
+        .grid-medias { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .video-wrapper { text-align: center; }
+        .video-caption { font-size: 0.95rem; margin-bottom: 15px; font-style: italic; color: var(--blanc-casse); }
+        .video-container {
+            position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;
+            border-radius: 8px; border: 1px solid #333;
+        }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0; }
+
+        .audio-player {
+            background: var(--noir-leger); padding: 15px 20px; margin-bottom: 15px;
+            display: flex; align-items: center; justify-content: space-between;
+            border-left: 4px solid var(--or-plat); border-radius: 4px;
+        }
+        .audio-date { color: var(--or-plat); font-size: 0.85rem; display: block; margin-top: 4px; }
+        audio { height: 35px; outline: none; }
+
+        /* --- Prestations --- */
+        .grid-prestations { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .carte { background: var(--noir-leger); padding: 25px; border-radius: 8px; border: 1px solid #333; transition: 0.3s; }
+        .carte:hover { border-color: var(--or-plat); transform: translateY(-5px); }
+
+        /* --- Contact --- */
+        .contact-box {
+            text-align: center; background: var(--noir-leger); padding: 50px 30px;
+            border: 2px solid var(--or-plat); border-radius: 10px; max-width: 800px; margin: auto;
+        }
+        .btn-or {
+            display: inline-block; background: var(--texture-or); color: black;
+            padding: 15px 40px; text-decoration: none; font-weight: bold;
+            border-radius: 50px; margin-top: 30px; animation: pulseBtn 2s infinite;
+        }
+        @keyframes pulseBtn {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+
+        @media (max-width: 768px) {
+            .deco-img { height: 200px; }
+            section { padding: 40px 5%; }
+            #album { padding-top: 110px; }
+            .audio-player { flex-direction: column; align-items: flex-start; gap: 10px; }
+            audio { width: 100%; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#album">L'ALBUM</a>
+        <a href="#prestations">PRESTATIONS</a>
+        <a href="#medias">MÉDIAS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+</header>
+
+<section id="album">
+    <div class="container-flex">
+        <div class="flex-item">
+            <img src="images/pochette.jpg" alt="Pochette Album Je Vous Aime" class="pochette">
+        </div>
+        <div class="flex-item">
+            <div class="badge-release titre-anime">PROCHAINE SORTIE : 1er FÉVRIER 2026</div>
+            <h1 class="titre-anime">JE VOUS AIME</h1>
+            <p><i>"Après des années à interpréter les grands standards, j'ai ressenti le besoin de laisser une trace de mon passage, de moi vers vous."</i></p>
+            <p>Mon nouveau titre, <strong>"L'inspiration"</strong>, sera disponible sur toutes les plateformes dès le 1er février 2026.</p>
+            
+            <div class="streaming-container">
+                <a href="https://open.spotify.com/intl-fr/artist/3WZoWJc5daJ1DYZCAZIByC" target="_blank" class="stream-link">SPOTIFY</a>
+                <a href="https://www.amazon.fr/music/player/artists/B08HS9H56L/chris-tapor" target="_blank" class="stream-link">AMAZON MUSIC</a>
+                <a href="https://www.youtube.com/channel/UCXT2cPLmx1_tukkBGecoCqg" target="_blank" class="stream-link">YOUTUBE</a>
+                <a href="https://www.deezer.com/fr/artist/106654042" target="_blank" class="stream-link">DEEZER</a>
+                <a href="https://music.apple.com/fr/song/jai-go%C3%BBt%C3%A9-aux-poisons/1862245215" target="_blank" class="stream-link">APPLE MUSIC</a>
+            </div>
+
+            <img src="images/micro.avif" alt="Microphone" class="micro-img">
+        </div>
+    </div>
+</section>
+
+<img src="images/piano.avif" alt="Piano" class="deco-img">
+
+<section id="prestations" style="background-color: var(--noir-leger);">
+    <h2 class="titre-anime">Prestations Piano-Voix</h2>
+    <div class="grid-prestations">
+        <div class="carte"><h3>Bars & Restos</h3><p>Ambiance conviviale et répertoire varié.</p></div>
+        <div class="carte"><h3>Mariages & Fêtes</h3><p>Émotion et sur-mesure pour vos moments clés.</p></div>
+        <div class="carte"><h3>Événementiel</h3><p>Professionnalisme pour vos soirées de gala.</p></div>
+    </div>
+</section>
+
+<img src="images/partition.avif" alt="Partition" class="deco-img">
+
+<section id="medias">
+    <h2 class="titre-anime">Espace Médias</h2>
+    
+    <h3 style="margin-bottom:30px;">Vidéos Live</h3>
+    <div class="grid-medias">
+        <div class="video-wrapper">
+            <p class="video-caption">Enregistrement "LIVE" sur scène à Montbrison, au Théâtre des Pénitents</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/TQdd9s8xALA" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div class="video-wrapper">
+            <p class="video-caption">"Mon audition en aveugle réussie à The Voice Roumanie"</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/LexUZUmXZSI" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <h3>Extraits de l'Album</h3>
+    <div class="audio-player">
+        <div><strong>J'ai goûté aux poisons</strong></div>
+        <audio controls src="audio/poison.mp3"></audio>
+    </div>
+
+    <div class="audio-player">
+        <div>
+            <strong>L'inspiration</strong>
+            <span class="audio-date">Sortie officielle sur toutes les plateformes : 01/02/2026</span>
+        </div>
+        <audio controls src="audio/inspiration.mp3"></audio>
+    </div>
+
+    <div class="audio-player">
+        <div><strong>Pardon</strong></div>
+        <audio controls src="audio/pardon.mp3"></audio>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact-box">
+        <h2>Me Contacter</h2>
+        <p style="font-size: 1.8rem; color: var(--or-plat); font-weight: bold;">06 60 41 92 26</p>
+        <p>christapor@gmail.com</p>
+        <a href="mailto:christapor@gmail.com" class="btn-or">ENVOYER UN MESSAGE</a>
+    </div>
+</section>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6978b3b99b8f88197ee11385/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+</body>
+</html>
